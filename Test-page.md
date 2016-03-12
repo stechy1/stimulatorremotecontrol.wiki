@@ -1,1 +1,0 @@
-Vítejte na wiki stránce pro vzdálené ovládání stimulatoru.
