@@ -4,5 +4,5 @@
 4. Jaký kód protokolu umí nastavit DELAY parametr u konkrétních LEDek (součást DISTRIBUTION na lcd dipleji)?
 5. Proč povolení náhodnosti 0x04 nemá v protkolu žádný parametr, když má 4 možnosti vypnuto/kratší/delší/kratší-delší?
 6. Jaký typ zprávy v protokolu reprezentuje "Duty Cycle" který je součástí t-VEP?
-7. Potřebovali bychom doplnění protokolu pro t-VEP, c-VEP a reakční testy
+7. Potřebovali bychom doplnění protokolu pro t-VEP, c-VEP a reakční testy (nevíme jak posílat patterny atp.)
  
