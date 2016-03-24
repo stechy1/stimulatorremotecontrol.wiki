@@ -3,4 +3,5 @@
 3. Jak se bude stimulátor chovat pokud budou připojené 4 LEDky a my jim nastavíme DISTRIBUTION na 10,20,20,10 (součet přes aktivný LED nebude 100)?
 4. Jaký kód umí nastavit DELAY parametr u konkrétních LEDek (součást rozložení)?
 5. Proč povolení náhodnosti 0x04 nemá žádný parametr když má 4 možnosti vypnuto/kratší/delší/kratší-delší
+6. Jaký typ zprávy v protokolu reprezentuje "Duty Cycle" který je součástí t-VEP?
  
