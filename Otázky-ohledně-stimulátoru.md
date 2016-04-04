@@ -6,4 +6,5 @@
 6. Jaký typ zprávy v protokolu reprezentuje "Duty Cycle" který je součástí t-VEP?
 7. Potřebovali bychom doplnění protokolu pro t-VEP, c-VEP (nevíme jak posílat patterny atp.)
 8. Jaké parametry nastavují reakční experimenty a jaké hodnoty se vracejí ze stimulátoru?
+9. Response Experiment - co přesně znamenají hodntoy M F A W H a dvě pohyblivé hodnoty dole v nastavení?
  
