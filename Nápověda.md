@@ -3,12 +3,12 @@
 
 ##ERP
 -Náhodnost
-..- Vypnuto
-..- Krátká
-..- Dlouhá
-..- Krátká i Dlouhá
+..-Vypnuto
+..-Krátká
+..-Dlouhá
+..-Krátká i Dlouhá
 
 -Hrana:
-..- Sestupná:
-..- Vzestupná:
+..-Sestupná:
+..-Vzestupná:
 
