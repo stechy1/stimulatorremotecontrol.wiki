@@ -1,4 +1,5 @@
-###  aplikace pro nastavení stimulátoru pro neuroinformatické epxerimenty
+# **Android aplikace pro nastavení stimulátoru pro neuroinformatické epxerimenty**
+
 
 
 <p align="center">
