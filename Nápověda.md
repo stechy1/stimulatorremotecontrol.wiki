@@ -29,11 +29,26 @@
 
 ###BCI - t-VEP
 * Délka pulsu:
-* Puls - SKEW:
+* Puls-SKEW:
+* Brightness:
 
 ###BCI - c-VEP
 * Bitový posun / Puls - SKEW:
 * Délka pulsu:
+* Brightness:
 
 ###Reakční experimenty
+* Počet cyklů:
+* Wait-fixed:
+* Wait-random:
+* Miss-time:
+* On-fail:
+  * Continue:
+  * Wait:
+* M:
+* F:
+* A:
+* W:
+* H:
+
 
