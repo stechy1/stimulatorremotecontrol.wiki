@@ -11,7 +11,7 @@
 ..-Sestupná:
 ..-Vzestupná:
 
-1. First ordered list item
+* Náhodnost
   * Unordered sub-list. 
   * Unordered sub-list.
   * Unordered sub-list. 
