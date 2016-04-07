@@ -2,10 +2,10 @@
 - slouží pro orientaci při používání aplikace, vysvětluje jednotlivé stimulace a jejich parametry
 
 - Náhodnost
-    -Vypnuto
-    -Krátká
-    -Dlouhá
-    -Krátká i Dlouhá
+    *Vypnuto
+    *Krátká
+    *Dlouhá
+    *Krátká i Dlouhá
 
 - Hrana:
 ..-Sestupná:
