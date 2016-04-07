@@ -1,14 +1,13 @@
 # Nápověda
 - slouží pro orientaci při používání aplikace, vysvětluje jednotlivé stimulace a jejich parametry
 
-##ERP
--Náhodnost
+*Náhodnost
 ..-Vypnuto
 ..-Krátká
 ..-Dlouhá
 ..-Krátká i Dlouhá
 
--Hrana:
+*Hrana:
 ..-Sestupná:
 ..-Vzestupná:
 
