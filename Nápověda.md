@@ -12,6 +12,10 @@
 ..-Vzestupná:
 
 1. First ordered list item
+  * Unordered sub-list. 
+  * Unordered sub-list.
+  * Unordered sub-list. 
+  * Unordered sub-list.
 2. Another item
   * Unordered sub-list. 
   * Unordered sub-list. 
