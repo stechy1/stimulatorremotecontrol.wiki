@@ -1,17 +1,20 @@
 # Nápověda
-- slouží pro orientaci při používání aplikace, vysvětluje jednotlivé stimulace a jejich parametry
+- slouží pro orientaci při používání aplikace, osvětluje význam jednotlivých parametrů stimulací
 
 ***
 
 ###ERP
+* Hrana: 
+  * Sestupně:
+  * Vzestupně:
+* Value:
+  * OUT:
+  * WAIT:
 * Náhodnost: 
   * Vypnuto: 
   * Krátká: 
   * Dlouhá: 
   * Krátká i Dlouhá: 
-* Hrana: 
-  * Sestupně:
-  * Vzestupně:
 * Typ parametru pro jednotlivé výstupy
   * Pulse - UP:
   * Pulse - DOWN:
