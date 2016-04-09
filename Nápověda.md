@@ -4,23 +4,23 @@
 ***
 
 ###ERP
-* Hrana: 
-  * Sestupně:
-  * Vzestupně:
-* Value:
-  * OUT:
-  * WAIT:
-* Náhodnost: 
-  * Vypnuto: 
-  * Krátká: 
-  * Dlouhá: 
-  * Krátká i Dlouhá: 
+* **Hrana**: 
+  * **Sestupně**:
+  * **Vzestupně**:
+* **Value**:
+  * **OUT**:
+  * **WAIT**:
+* **Náhodnost**: 
+  * **Vypnuto**: 
+  * **Krátká**: 
+  * **Dlouhá**: 
+  * **Krátká i Dlouhá**: 
 * Typ parametru pro jednotlivé výstupy
-  * Pulse - UP: doba v [ms] po kterou je výstup aktivní
-  * Pulse - DOWN: doba v [ms] po kterou je výstup neaktivní
-  * Distribution-value: rozdělení pravděpodobnosti v [%], počet bliknutí výstupu je odvozen z této hodnoty, mezi n-výstupů je rozděleno 100 % 
-  * Distribution-delay:
-  * Brightness: nastavuje jas v [%] pro jednotlivé výstupy, každý výstup může mít jinou hodnotu jasu
+  * **Pulse - UP**: doba v [ms] po kterou je výstup aktivní
+  * **Pulse - DOWN**: doba v [ms] po kterou je výstup neaktivní
+  * **Distribution-value**: rozdělení pravděpodobnosti v [%], počet bliknutí výstupu je odvozen z této hodnoty, mezi n-výstupů je rozděleno 100 % 
+  * **Distribution-delay**:
+  * **Brightness**: nastavuje jas v [%] pro jednotlivé výstupy, každý výstup může mít jinou hodnotu jasu
  
 ###BCI - f-VEP
 * Nastavení parametrů pro jednotlivé výstupy
