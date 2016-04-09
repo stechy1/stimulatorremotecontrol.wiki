@@ -16,16 +16,16 @@
   * Dlouhá: 
   * Krátká i Dlouhá: 
 * Typ parametru pro jednotlivé výstupy
-  * Pulse - UP:
-  * Pulse - DOWN:
-  * Distribution - value:
-  * Distribution - delay:
-  * Brightness:
+  * Pulse - UP: doba v [ms] po kterou je výstup aktivní
+  * Pulse - DOWN: doba v [ms] po kterou je výstup neaktivní
+  * Distribution-value: rozdělení pravděpodobnosti v [%], počet bliknutí výstupu je odvozen z této hodnoty, mezi n-výstupů je rozděleno 100 % 
+  * Distribution-delay:
+  * Brightness: nastavuje jas v [%] pro jednotlivé výstupy, každý výstup může mít jinou hodnotu jasu
  
 ###BCI - f-VEP
 * Nastavení parametrů pro jednotlivé výstupy
-  * Pulse - UP:
-  * Pulse - DOWN:
+  * Pulse-UP:
+  * Pulse-DOWN:
   * Frequency:
   * Duty cycle:
   * Brightness:
