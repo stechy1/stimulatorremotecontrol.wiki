@@ -27,7 +27,7 @@
   * **Pulse-UP**:
   * **Pulse-DOWN**:
   * **Frequency**:
-  * **Duty cycle**:
+  * **Duty cycle**: hodonta v procentech (1-99), určuje délku pulzu při nastavení frekvence
   * **Brightness**:
 
 ###BCI - t-VEP
