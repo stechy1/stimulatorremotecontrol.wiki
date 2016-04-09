@@ -24,34 +24,36 @@
  
 ###BCI - f-VEP
 * Nastavení parametrů pro jednotlivé výstupy
-  * Pulse-UP:
-  * Pulse-DOWN:
-  * Frequency:
-  * Duty cycle:
-  * Brightness:
+  * **Pulse-UP**:
+  * **Pulse-DOWN**:
+  * **Frequency**:
+  * **Duty cycle**:
+  * **Brightness**:
 
 ###BCI - t-VEP
-* Délka pulsu:
-* Puls-SKEW:
-* Brightness:
+* **Velikost patternu a jeho význam**:
+* **Délka pulsu**:
+* **Puls-SKEW**:
+* **Brightness**:
 
 ###BCI - c-VEP
-* Bitový posun / Puls - SKEW:
-* Délka pulsu:
-* Brightness:
+* **Význam patternu**:
+* **Bitový posun / Puls - SKEW**:
+* **Délka pulsu**:
+* **Brightness**:
 
 ###Reakční experimenty
-* Počet cyklů:
-* Wait-fixed:
-* Wait-random:
-* Miss-time:
-* On-fail:
-  * Continue:
-  * Wait:
-* M:
-* F:
-* A:
-* W:
-* H:
+* **Počet cyklů**:
+* **Wait-fixed**:
+* **Wait-random**:
+* **Miss-time**:
+* **On-fail**:
+  * **Continue**:
+  * **Wait**:
+* **M**:
+* **F**:
+* **A**:
+* **W**:
+* **H**:
 
 
