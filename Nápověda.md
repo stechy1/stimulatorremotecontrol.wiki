@@ -31,10 +31,11 @@
   * **Brightness**:
 
 ###BCI - t-VEP
-* **Velikost patternu a jeho význam**:
+* **Velikost patternu**:
 * **Délka pulsu**:
 * **Puls-SKEW**:
 * **Brightness**:
+* **Pattern pro jednotlivé výstupy**:
 
 ###BCI - c-VEP
 * **Význam patternu**:
