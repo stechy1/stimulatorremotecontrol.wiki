@@ -8,3 +8,14 @@
 8. Jaké parametry nastavují reakční experimenty a jaké hodnoty se vracejí ze stimulátoru?
 9. Response Experiment - co přesně znamenají hodntoy M F A W H a dvě pohyblivé hodnoty dole v nastavení?
  
+
+###dosavadní získané informace:
+
+ad 1) ano, delka je pevna. na zbytku dat nezalezi
+ad 2) chyba v indexaci. nova verze stimulatoru ma 8 LED, 0-3 ma kazda nastavitelny jas, 4-5 a 6-7 maji jas sdileny ve dvojici
+ad 3) distribution parametr musi hlidat ten kdo ji nastavuje. pri vami zvolenem prikladu pujde zbytek na LED4, ktera neni pripojena -> nebude blikat nic
+ad 4) delay pouziva pouze erp
+ad 5) chyba v dokumentaci, parametr 1B, povolena hodnota 0-3, 0 = vypnuto, 1 = kratsi, 2 = delsi, 3 = na obe strany
+ad 6) duty cycle je hodonta v procentech (1-99), urcuje delku pulzu pri nastaveni frekvence
+ad 7) doplnim
+ad 8) doplnim
