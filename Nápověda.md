@@ -40,11 +40,11 @@
 ###BCI - c-VEP
 * **Význam patternu**:
 * **Bitový posun / Puls - SKEW**:
-* **Délka pulsu**:
+* **Puls - LENGHT**:
 * **Brightness**:
 
 ###Reakční experimenty
-* **Počet cyklů**:
+* **Cycle count**:
 * **Wait-fixed**:
 * **Wait-random**:
 * **Miss-time**:
