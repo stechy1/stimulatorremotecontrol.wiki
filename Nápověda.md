@@ -31,8 +31,8 @@
   * **Brightness**:
 
 ###BCI - t-VEP
-* **Velikost patternu**:
-* **Délka pulsu**:
+* **Pattern lenght**:
+* **Puls-LENGHT**:
 * **Puls-SKEW**:
 * **Brightness**:
 * **Pattern pro jednotlivé výstupy**:
