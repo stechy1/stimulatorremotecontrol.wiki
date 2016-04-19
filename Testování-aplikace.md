@@ -8,3 +8,5 @@
 - Automatizované testy:
   - JUnit testing (testování jednotlivých metod v aplikaci přímo z vývojového prostředí - není nutné sestavovat .apk)
   - UI testing - ESPRESSO od Googlu (testování uživatelského rozhraní -> nutný deploy .apk do simulátoru nebo telefonu spolu s .apk, která dělá automatické snénářové testy)
+
+- Testování kompatibility (zkouška aplikace na více android zařízeních, specifikace počítá s Android 4.1.2 - Android N)
