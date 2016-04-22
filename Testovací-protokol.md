@@ -18,3 +18,8 @@
   - Důležitý druh testování, který slouží k vylepšení uživatelského rozhraní a zlepšení uživatelského komfortu při používání aplikace.
   - Výsledkem tohoto testování je sada několika doporučení označených labelem "Design"
 
+
+**Obr.2: náhled doporučení inicializované intuitivním testováním GUI (Label:Design)**
+<p align="center">
+  <img src="http://i.imgur.com/tT5NKMY.png" width="600"/>
+</p>
