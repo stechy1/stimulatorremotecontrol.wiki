@@ -1,4 +1,9 @@
 # Testovací protokol 
 - Monkey testing
-  - odhalil desítky Bugů, které jsou všechny popsány v oficiálním repozitáři naší aplikace
-  - v prvotní části vývoje to byl jediný způsob testování aplikace, který jsme prováděli
+  - Ddhalil desítky bugů, které jsou všechny popsány v oficiálním repozitáři naší aplikace.
+  - V prvotní části vývoje to byl jediný způsob testování aplikace, který jsme prováděli.
+  - Při nedostatečné znalosti programování pro Android se bohužel bez těchto testů neobejdeme.
+- Scénářové testy
+  - Toto jsou prakticky monkey testing, které má svůj "příběh".
+  - Zavedením scénářových testů se objevilo značné množství chyb, převážně v modelové části aplikace, seznam Bugů je k dispozici opět na oficiálním repozitáři naší aplikace.
+  - Tento způsob se spolu s zvětšující se aplikací ukázal jako velice neefektivní a to hlavně kvůli časové náročnosti.
