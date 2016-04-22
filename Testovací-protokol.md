@@ -7,3 +7,9 @@
   - Toto jsou prakticky monkey testing, které má svůj "příběh".
   - Zavedením scénářových testů se objevilo značné množství chyb, převážně v modelové části aplikace, seznam Bugů je k dispozici opět na oficiálním repozitáři naší aplikace.
   - Tento způsob se spolu s zvětšující se aplikací ukázal jako velice neefektivní a to hlavně kvůli časové náročnosti.
+
+
+**Obr.1: náhled bugů z monkey a scénářových testů (Label:Bug)**
+<p align="center">
+  <img src="http://i.imgur.com/CbiT8G9.png" width="400"/>
+</p>
