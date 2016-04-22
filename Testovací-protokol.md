@@ -13,3 +13,8 @@
 <p align="center">
   <img src="http://i.imgur.com/CbiT8G9.png" width="600"/>
 </p>
+
+- Test intuitivního GUI
+  - Důležitý druh testování, který slouží k vylepšení uživatelského rozhraní a zlepšení uživatelského komfortu při používání aplikace.
+  - Výsledkem tohoto testování je sada několika doporučení označených labelem "Design"
+
