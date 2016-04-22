@@ -11,5 +11,5 @@
 
 **Obr.1: náhled bugů z monkey a scénářových testů (Label:Bug)**
 <p align="center">
-  <img src="http://i.imgur.com/CbiT8G9.png" width="400"/>
+  <img src="http://i.imgur.com/CbiT8G9.png" width="600"/>
 </p>
