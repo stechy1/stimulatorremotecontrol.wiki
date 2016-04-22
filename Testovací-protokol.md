@@ -9,7 +9,7 @@
   - Tento způsob se spolu s zvětšující se aplikací ukázal jako velice neefektivní a to hlavně kvůli časové náročnosti.
 
 
-**Obr.1: náhled bugů z monkey a scénářových testů (Label:Bug)**
+**Obr.1: náhled reportovaných bugů z monkey a scénářových testů (Label:Bug)**
 <p align="center">
   <img src="http://i.imgur.com/CbiT8G9.png" width="600"/>
 </p>
