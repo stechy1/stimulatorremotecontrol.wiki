@@ -32,5 +32,5 @@
 
 **Obr.3: Rozložení verze Androidu**
 <p align="center">
-  <img src="http://i.imgur.com/3quWSOo.png" width="600"/>
+  <img src="http://i.imgur.com/3quWSOo.png" width="350"/>
 </p>
