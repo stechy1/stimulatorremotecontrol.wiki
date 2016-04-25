@@ -36,9 +36,9 @@
 </p>
 
 - Unit testování:
-  - Bylo napsáno **165** testů z čehož **13** bylo chybných, jednalo se většinou o nedotažené návrhy tříd a chyba byla způsobena neopatrnou manipulací s ní, aplikace samotná by takové chyby vyvolat neměla. Problémy jsou opraveny v nové verzi aplikace. 
+  - Bylo napsáno **175** testů z čehož **13** se po spuštění ukázalo jako chybných, jednalo se většinou o nedotažené návrhy tříd a chyba byla způsobena neopatrnou manipulací s ní např. vynucením privátního konstruktoru, aplikace samotná by takové chyby vyvolat neměla. Problémy jsou opraveny v další verzi aplikace. 
   - report z testování lze nalézt v repozitáři aplikace `http://stechy1.github.io/Test%20Results%20-%20Test.html`
-  - Zaměření testů:
+  - Zaměření Unit testů:
     - Správce konfigurací
     - Konfigurace jednotlivých experimentů
     - Pomocné metody
