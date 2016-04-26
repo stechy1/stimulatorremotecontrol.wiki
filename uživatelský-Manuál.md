@@ -38,6 +38,23 @@
 - Každý experiment disponuje svým správcem konfigurací.
 
 <p align="center">
-  <img src="http://i.imgur.com/qEoApQ0.png" width="300"/>
-  <img src="http://i.imgur.com/PPLARJ4.png" width="300"/>
+  <img src="http://i.imgur.com/R7DOgp3.png" width="300"/>
+  <img src="http://i.imgur.com/0kdRRwF.png" width="300"/>
 </p>
+
+1. Nová konfigurace - vyvolá nabídku pro zadání názvu viz 9.
+2. Uložení všech konfigurací - pokud u sebe má konfigurace značku (8.) je každá takto označená položka uložena do souboru
+3. Spustit stimulaci s vybranou konfigurací
+4. zastavit stimulaci
+5. List konfigurací - může být posouván při větším počtu, pokud je text konfigurace šedý, tak není načetlá v paměti ze souboru, po kliknutí se tento stav změní
+6. Zaškrtnutí konfigurace - takto vybranou konfiguraci je možné parametry upravovat a tím je vyvolána ikonka (8.)
+7. Count - zobrazuje počet výstupů, které jsou nastavené v konfiguraci
+8. Označení změny stavu konfigurace a je tedy nutné tuto konfiguraci uložit tlačítkem (2.)
+9. Zadávání názvu nové konfigurace
+<p align="center">
+  <img src="http://i.imgur.com/iCYGLTn.png" width="300"/>
+</p> 
+10. Po dlouhém podržení nad konkrétní konfigurací se zobrazí kontextová nabídka
+11. Duplikování - pro rychlejší nastavení několika podobných konfigurací 
+12. Smazání konfigurace
+13. Přejmenování konfigurace
