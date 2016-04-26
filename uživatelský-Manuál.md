@@ -1,9 +1,9 @@
 # uživatelksý Manuál
 
-   verze 0.5
-   '->' znamená kliknutí na položku
+   - verze 0.5
+   - '->' znamená kliknutí na položku
 
-### Základní prvky aplikace
+### Základní elementy aplikace
 - Do levého zobrazení se dostaneme při každém spuštění aplikace (12.)
 <p align="center">
   <img src="http://i.imgur.com/7hY0sIW.png" width="300"/>
@@ -31,4 +31,6 @@
   <img src="http://i.imgur.com/PPLARJ4.png" width="300"/>
 </p>
 13. Nápověda aplikace je soupis všech experimentů a parametrů, vysvětluje jejich význam.
-14. Pokud za běhu aplikace dojde k vypnutí BT, aplikace zareaguje hláškou, která nutí BT znovu zapnout. 
+14. Pokud za běhu dojde k vypnutí BT z jiné strany, aplikace zareaguje a nutí uživatele BT znovu zapnout.
+
+### Správce konfigurací 
