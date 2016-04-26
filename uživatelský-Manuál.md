@@ -34,3 +34,10 @@
 14. Pokud za běhu dojde k vypnutí BT z jiné strany, aplikace zareaguje a nutí uživatele BT znovu zapnout.
 
 ### Správce konfigurací 
+
+- Každý experiment disponuje svým správcem konfigurací.
+
+<p align="center">
+  <img src="http://i.imgur.com/qEoApQ0.png" width="300"/>
+  <img src="http://i.imgur.com/PPLARJ4.png" width="300"/>
+</p>
